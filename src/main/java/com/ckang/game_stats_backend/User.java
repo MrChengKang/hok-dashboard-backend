@@ -11,6 +11,7 @@ public class User {
 
   private String username;
   private String password;
+  private String email;
 
   // 1. 空構造函數 (JPA 必須)
   public User() {
@@ -40,4 +41,13 @@ public class User {
   public void setPassword(String password) {
     this.password = password;
   }
+
+  public String getEmail() {
+    return email;
+  }
+
+  public void setEmail(String email) {
+    this.email = email;
+  }
+
 }

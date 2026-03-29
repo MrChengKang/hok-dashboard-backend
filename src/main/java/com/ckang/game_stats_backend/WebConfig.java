@@ -1,3 +1,6 @@
+// 路徑：src/main/java/com/ckang/game_stats_backend/WebConfig.java
+package com.ckang.game_stats_backend;
+
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

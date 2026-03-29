@@ -5,9 +5,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import java.util.List;
 
 @RestController
-// 注意：origins 後面不要加斜槓 "/"，有時會導致匹配失敗
-@CrossOrigin(origins = "http://localhost:5173")
 @RequestMapping("/api/matches")
+@CrossOrigin(origins = "https://hok-dashboard-frontend.vercel.app")
 public class TestController {
 
   @Autowired

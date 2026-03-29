@@ -10,7 +10,7 @@ public class WebConfig implements WebMvcConfigurer {
   @Override
   public void addCorsMappings(CorsRegistry registry) {
     registry.addMapping("/**") // 准許所有 API 路徑
-        .allowedOrigins("http://localhost:5173") // 准許 React 預設端口
+        .allowedOrigins("https://hok-dashboard-frontend.vercel.app")
         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
         .allowedHeaders("*")
         .allowCredentials(true);

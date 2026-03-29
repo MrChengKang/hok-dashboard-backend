@@ -6,7 +6,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/matches")
-@CrossOrigin(origins = "https://hok-dashboard-frontend.vercel.app")
+@CrossOrigin(origins = "https://hok-dashboard-frontend.vercel.app") // 44
 public class TestController {
 
   @Autowired
